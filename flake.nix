@@ -17,7 +17,7 @@
           cargoLock = {
             lockFile = ./Cargo.lock;
             outputHashes = {
-              "ldk-server-client-0.1.0" = "sha256-OzmKTOX3wROk1DXxwsj/RmFiohLYHA0nFv6bKtYCx8g=";
+              "ldk-server-client-0.1.0" = "sha256-Kf9XuzE9RQawsJvUIKv4grKGPMhKQ8fnuTPFYHT2mdk=";
             };
           };
           meta = {

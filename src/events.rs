@@ -223,7 +223,6 @@ async fn channel_message(node: &Node, event: ChannelStateChanged) -> Option<Stri
 			Some(format!("⏳ Opening channel with {peer}{capacity}{opener}"))
 		},
 		ChannelState::Ready => Some(format!("🌹 Channel opened with {peer}{capacity}")),
-		ChannelState::OpenFailed => Some(format!("⚠️ Channel open with {peer} failed{reason}")),
 		ChannelState::Closed => {
 			let closer = match ChannelClosureInitiator::from_i32(event.closure_initiator) {
 				Some(ChannelClosureInitiator::Local) => " (closed by us)",
